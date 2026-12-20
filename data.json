@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-19T23:39:55.801091+00:00",
+  "last_updated": "2026-12-20T03:00:01.861154+00:00",
   "weather": {
-    "temp": 18.0,
+    "temp": 17.2,
     "condition": "sunny"
   },
-  "aqi": 100,
+  "aqi": 150,
   "traffic": {
-    "speed_kmh": 31
+    "speed_kmh": 24
   },
   "metro_density": "low",
   "news_sentiment": 0.2,
-  "flight_count": 0
+  "flight_count": 1
 }
