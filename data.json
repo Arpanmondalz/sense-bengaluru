@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-23T20:20:49.232064+00:00",
+  "last_updated": "2026-12-24T00:35:16.978956+00:00",
   "weather": {
-    "temp": 17.3,
-    "condition": "sunny"
+    "temp": 16.2,
+    "condition": "cold"
   },
   "aqi": 200,
   "traffic": {
-    "speed_kmh": 33
+    "speed_kmh": 29
   },
   "metro_density": "low",
   "news_sentiment": 0.2,
